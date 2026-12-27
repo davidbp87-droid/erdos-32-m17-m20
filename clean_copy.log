@@ -1,18 +1,38 @@
-k=17 first_uncovered=1339 M>=1338
+$ python3 verify.py
+k=17 [original] first_uncovered=1339 M>=1338
   drop-one first_uncovered min/max: 2 1244
-k=18 first_uncovered=1391 M>=1390
+k=18 [original] first_uncovered=1391 M>=1390
   drop-one first_uncovered min/max: 2 781
-k=19 first_uncovered=1634 M>=1633
+k=19 [original] first_uncovered=1634 M>=1633
   drop-one first_uncovered min/max: 2 1269
-k=20 first_uncovered=1839 M>=1838
+k=20 [original] first_uncovered=1839 M>=1838
   drop-one first_uncovered min/max: 2 1634
+k=17 [reviewer] first_uncovered=1391 M>=1390
+  drop-one first_uncovered min/max: 2 632
+k=18 [reviewer] first_uncovered=1814 M>=1813
+  drop-one first_uncovered min/max: 2 960
+k=19 [reviewer] first_uncovered=1927 M>=1926
+  drop-one first_uncovered min/max: 2 1102
+k=20 [reviewer] first_uncovered=2601 M>=2600
+  drop-one first_uncovered min/max: 2 730
+negative control: dropping any shift breaks every claimed bound: OK
 PASS
-k=17 uncovered_in_[2,1338]=[] count=0 first_uncovered_covered=False
+$ python3 verify2.py
+k=17 [original] uncovered_in_[2,1338]=[] count=0 first_uncovered_covered=False
   mutation largest+1 uncovered count=4 first=[1244]
-k=18 uncovered_in_[2,1390]=[] count=0 first_uncovered_covered=False
+k=18 [original] uncovered_in_[2,1390]=[] count=0 first_uncovered_covered=False
   mutation largest+1 uncovered count=7 first=[668]
-k=19 uncovered_in_[2,1633]=[] count=0 first_uncovered_covered=False
+k=19 [original] uncovered_in_[2,1633]=[] count=0 first_uncovered_covered=False
   mutation largest+1 uncovered count=9 first=[668]
-k=20 uncovered_in_[2,1838]=[] count=0 first_uncovered_covered=False
+k=20 [original] uncovered_in_[2,1838]=[] count=0 first_uncovered_covered=False
   mutation largest+1 uncovered count=1 first=[1634]
+k=17 [reviewer] uncovered_in_[2,1390]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=8 first=[583]
+k=18 [reviewer] uncovered_in_[2,1813]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=15 first=[344]
+k=19 [reviewer] uncovered_in_[2,1926]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=9 first=[744]
+k=20 [reviewer] uncovered_in_[2,2600]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=14 first=[730]
+negative controls: largest-shift mutation and planted bound+1 claim fail for every witness: OK
 PASS
