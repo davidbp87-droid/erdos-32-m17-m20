@@ -1,0 +1,18 @@
+k=17 first_uncovered=1339 M>=1338
+  drop-one first_uncovered min/max: 2 1244
+k=18 first_uncovered=1391 M>=1390
+  drop-one first_uncovered min/max: 2 781
+k=19 first_uncovered=1634 M>=1633
+  drop-one first_uncovered min/max: 2 1269
+k=20 first_uncovered=1839 M>=1838
+  drop-one first_uncovered min/max: 2 1634
+PASS
+k=17 uncovered_in_[2,1338]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=4 first=[1244]
+k=18 uncovered_in_[2,1390]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=7 first=[668]
+k=19 uncovered_in_[2,1633]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=9 first=[668]
+k=20 uncovered_in_[2,1838]=[] count=0 first_uncovered_covered=False
+  mutation largest+1 uncovered count=1 first=[1634]
+PASS
