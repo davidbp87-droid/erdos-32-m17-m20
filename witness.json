@@ -1,0 +1,6 @@
+{"problem":32,"definition":"M(k)=largest N such that k nonnegative shifts A have every n in [2,N] equal to prime+a, a in A",
+"witnesses":[
+{"k":17,"first_uncovered":1339,"M_lower_bound":1338,"shifts":[0,1,2,3,4,5,58,72,74,76,77,78,109,131,217,219,1203]},
+{"k":18,"first_uncovered":1391,"M_lower_bound":1390,"shifts":[0,1,2,3,4,5,58,74,76,77,78,98,109,217,221,252,255,567]},
+{"k":19,"first_uncovered":1634,"M_lower_bound":1633,"shifts":[0,1,2,3,4,5,18,36,77,100,109,132,196,217,221,255,332,524,567]},
+{"k":20,"first_uncovered":1839,"M_lower_bound":1838,"shifts":[0,1,2,3,4,5,18,36,77,100,109,132,196,217,219,221,332,524,1005,1555]}]}
